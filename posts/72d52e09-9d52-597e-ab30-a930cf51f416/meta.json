@@ -1,0 +1,10 @@
+{
+  "id": "72d52e09-9d52-597e-ab30-a930cf51f416",
+  "title": "01 · Core Scaling Math (O(N²) → O(1) / O(Δ)) — Awesome-OS Evidence Pack",
+  "category": "Evidence",
+  "labels": [
+    "evidence"
+  ],
+  "url": "./evidence/scaling-math.html",
+  "source": "evidence/scaling-math.html"
+}

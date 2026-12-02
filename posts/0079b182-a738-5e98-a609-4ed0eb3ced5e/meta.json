@@ -1,0 +1,12 @@
+{
+  "id": "0079b182-a738-5e98-a609-4ed0eb3ced5e",
+  "title": "21 — The 9-Layer B8G-ABI Chromium Architecture: Where Multi-Processing, Per-Isolate Pools &amp; Lock-Free SPSC Belong — Awesome-OS Blog",
+  "category": "Dev History",
+  "labels": [
+    "dev-history",
+    "b8g-abi",
+    "browser"
+  ],
+  "url": "./21-9-layer-b8g-abi-chromium-concurrency-and-production-roi.html",
+  "source": "21-9-layer-b8g-abi-chromium-concurrency-and-production-roi.html"
+}

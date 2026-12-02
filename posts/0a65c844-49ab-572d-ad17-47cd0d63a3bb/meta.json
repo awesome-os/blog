@@ -1,0 +1,10 @@
+{
+  "id": "0a65c844-49ab-572d-ad17-47cd0d63a3bb",
+  "title": "Chapter 5: W^X (RW → RX) In-Memory Linking &amp; Lazy Trampolines — The White Dragon Book",
+  "category": "Book",
+  "labels": [
+    "book"
+  ],
+  "url": "./book/ch05-wx-in-memory-linking-trampolines.html",
+  "source": "book/ch05-wx-in-memory-linking-trampolines.html"
+}

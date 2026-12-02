@@ -1,0 +1,11 @@
+{
+  "id": "f79608b0-0b28-5e2e-a18d-b6be89e9c9c0",
+  "title": "Semantic ABI Stability: Why Strict Versioned C11 Tables Turn Monoliths Into Immortal Platforms — The White Dragon Book",
+  "category": "Book",
+  "labels": [
+    "book",
+    "b8g-abi"
+  ],
+  "url": "./book/white-dragon-book-semantic-abi-stability.html",
+  "source": "book/white-dragon-book-semantic-abi-stability.html"
+}

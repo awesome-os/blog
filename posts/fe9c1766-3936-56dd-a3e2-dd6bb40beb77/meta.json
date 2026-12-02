@@ -1,0 +1,10 @@
+{
+  "id": "fe9c1766-3936-56dd-a3e2-dd6bb40beb77",
+  "title": "Chapter 7: Lock-Free Zero-Copy IPC (ipcz SPSC Rings) — The White Dragon Book",
+  "category": "Book",
+  "labels": [
+    "book"
+  ],
+  "url": "./book/ch07-lock-free-ipcz-spsc-rings.html",
+  "source": "book/ch07-lock-free-ipcz-spsc-rings.html"
+}

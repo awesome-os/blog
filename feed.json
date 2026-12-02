@@ -1,0 +1,1844 @@
+{
+  "schema": "awesome-os.blog-feed.v1",
+  "total": 169,
+  "categories": [
+    "Dev History",
+    "Book",
+    "Evidence",
+    "Kids & Stories",
+    "Showcase"
+  ],
+  "items": [
+    {
+      "id": "4c817fb0-541e-54e4-a1a4-64b3f69b45ef",
+      "title": "01 — Ending the Browser &amp; Compiler-Install Era: The E2C Breakthrough — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history",
+        "browser"
+      ],
+      "url": "./01-ending-the-browser-era-e2c-milestone.html",
+      "metaPath": "./posts/4c817fb0-541e-54e4-a1a4-64b3f69b45ef/meta.json"
+    },
+    {
+      "id": "fed1c9d0-1e0d-5b95-add5-f4f732831950",
+      "title": "02 — Evolving Beyond Legacy `lo`: Composable V8 Snapshots, CDP, and Self-Maintaining CI — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history"
+      ],
+      "url": "./02-evolving-beyond-lo-v8-snapshots-and-self-maintaining-ci.html",
+      "metaPath": "./posts/fed1c9d0-1e0d-5b95-add5-f4f732831950/meta.json"
+    },
+    {
+      "id": "4e3a9476-ccc8-5291-a66f-6827be4b68a5",
+      "title": "03 — Under Adversarial Fire: Verifying Awesome-OS's Lock-Free Capability &amp; Epoch Memory Model — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history",
+        "b8g-abi"
+      ],
+      "url": "./03-adversarial-memory-model-review-capability-epochs.html",
+      "metaPath": "./posts/4e3a9476-ccc8-5291-a66f-6827be4b68a5/meta.json"
+    },
+    {
+      "id": "b7c10769-e28c-5765-a982-64c90a8f258d",
+      "title": "04 — Beyond CSS: Flat-Array O(N) Layout &amp; Pluggable Window Managers for Millions of Users — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history"
+      ],
+      "url": "./04-beyond-css-flat-array-layout-and-pluggable-window-managers.html",
+      "metaPath": "./posts/b7c10769-e28c-5765-a982-64c90a8f258d/meta.json"
+    },
+    {
+      "id": "501bae81-56d2-569f-ad22-73a79f9eec54",
+      "title": "05 — Full-Speed Internal, Paced Legacy Host: Inventing the Host Debugging Facade — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history"
+      ],
+      "url": "./05-full-speed-internal-paced-legacy-host-debug-facade.html",
+      "metaPath": "./posts/501bae81-56d2-569f-ad22-73a79f9eec54/meta.json"
+    },
+    {
+      "id": "8e61d68e-9121-56d0-af92-33322f6e9a4b",
+      "title": "06 — Dismantling Legacy Interfaces: Hardforks, Electron Forensics, and Cloud Collapse — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history"
+      ],
+      "url": "./06-dismantling-legacy-interfaces-hardforks-electron-cloud-collapse.html",
+      "metaPath": "./posts/8e61d68e-9121-56d0-af92-33322f6e9a4b/meta.json"
+    },
+    {
+      "id": "ffcadb54-5e85-561d-a852-877e1bc0feba",
+      "title": "07 — From Early Kernel &amp; Master Plans to B8G-SECT-1 and Scalar/UVS Topology — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history",
+        "b8g-abi"
+      ],
+      "url": "./07-from-early-kernel-plans-to-b8g-sect-1-and-scalar-uvs.html",
+      "metaPath": "./posts/ffcadb54-5e85-561d-a852-877e1bc0feba/meta.json"
+    },
+    {
+      "id": "dc21e1fa-c79a-5b05-adc7-de607ceab7df",
+      "title": "08 — Empirical Proof Archive: Constant-Time @oblivious, T2 3.74 ms Boot, and Driver Fabric — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history"
+      ],
+      "url": "./08-empirical-proof-archive-constant-time-t2-boot-driver-fabric.html",
+      "metaPath": "./posts/dc21e1fa-c79a-5b05-adc7-de607ceab7df/meta.json"
+    },
+    {
+      "id": "69ee9cda-f9ac-5a1b-ab00-7202277a7a22",
+      "title": "09 — Deep Research &amp; Legacy Docs Index: Where Every Historical Finding Lives — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history"
+      ],
+      "url": "./09-deep-research-and-legacy-docs-index.html",
+      "metaPath": "./posts/69ee9cda-f9ac-5a1b-ab00-7202277a7a22/meta.json"
+    },
+    {
+      "id": "95223374-3f37-57e0-a600-ea03ab61fb6b",
+      "title": "10 — Section + Intersection + Markdown: Executable Living OS Notebooks &amp; Remote Docs — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history"
+      ],
+      "url": "./10-executable-markdown-notebooks-and-dual-transport-docs.html",
+      "metaPath": "./posts/95223374-3f37-57e0-a600-ea03ab61fb6b/meta.json"
+    },
+    {
+      "id": "811afe9a-d41e-53ca-aaa4-55aa78511b0a",
+      "title": "11 — Stealify Composition Algebra &amp; Geometric Surface Language (wedge, meet, project, evolve) — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history"
+      ],
+      "url": "./11-stealify-composition-algebra-and-geometric-surface-language.html",
+      "metaPath": "./posts/811afe9a-d41e-53ca-aaa4-55aa78511b0a/meta.json"
+    },
+    {
+      "id": "df484161-6050-55ee-a246-cf86d5c303ed",
+      "title": "12 — Native HTML5, CSS Flexbox &amp; Reactive JS Without Forking WebKit (b8g-html) — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history",
+        "b8g-abi"
+      ],
+      "url": "./12-b8g-html-native-html-css-js-without-webkit.html",
+      "metaPath": "./posts/df484161-6050-55ee-a246-cf86d5c303ed/meta.json"
+    },
+    {
+      "id": "f019e49b-4ae1-587f-a4b7-efbc47b5636b",
+      "title": "13 — The Google V8 &amp; Chromium Side-Challenge: Giving Back While Advancing Awesome-OS — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history",
+        "browser"
+      ],
+      "url": "./13-google-v8-chromium-side-challenge-and-verification-pipeline.html",
+      "metaPath": "./posts/f019e49b-4ae1-587f-a4b7-efbc47b5636b/meta.json"
+    },
+    {
+      "id": "314665c8-ff9e-58c7-aa6e-10fa3ce93d8d",
+      "title": "14 — From Crash Recovery to a Zero-WebKit Browser &amp; 66.8M ops/sec Pipeline: The Complete Command Playbook — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history",
+        "browser"
+      ],
+      "url": "./14-crash-recovery-to-zero-webkit-browser-command-playbook.html",
+      "metaPath": "./posts/314665c8-ff9e-58c7-aa6e-10fa3ce93d8d/meta.json"
+    },
+    {
+      "id": "26bcd88c-7f83-51a4-a0eb-70f06264ae1d",
+      "title": "15 — Introducing B8G Xenon 1B: Tiny Cognitive Core, AtlasKV Memory &amp; Awesome-OS Harness — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history",
+        "b8g-abi"
+      ],
+      "url": "./15-b8g-xenon-1b-cognitive-core-and-atlaskv-memory.html",
+      "metaPath": "./posts/26bcd88c-7f83-51a4-a0eb-70f06264ae1d/meta.json"
+    },
+    {
+      "id": "bd545605-9bef-54d3-ac53-346bb39ae3d4",
+      "title": "16 — The Verified Benchmark Flex Sheet: V8 15.6.77 CAS, 66.8M ops/sec IPC, 25.1x B8G Xenon 1B &amp; Chromium Sparse Attack — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history",
+        "browser"
+      ],
+      "url": "./16-verified-benchmark-flex-sheet-and-chromium-sparse-attack.html",
+      "metaPath": "./posts/bd545605-9bef-54d3-ac53-346bb39ae3d4/meta.json"
+    },
+    {
+      "id": "060f6160-bd35-5760-ae1a-0dbe53a8b78f",
+      "title": "17 — First-Class Chromium Core: .b8p CAS Builds, Auto-Update, Telemetry &amp; Phased Migration (b8g-chromium) — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history",
+        "browser"
+      ],
+      "url": "./17-chromium-first-class-section-autoupdate-telemetry-migration.html",
+      "metaPath": "./posts/060f6160-bd35-5760-ae1a-0dbe53a8b78f/meta.json"
+    },
+    {
+      "id": "308dee67-7ac8-53b5-addc-2cb457fc4bb7",
+      "title": "18 — The Inference Manager: Execution &lt;-&gt; Projection as a First-Class OS Peer to Task Manager — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history"
+      ],
+      "url": "./18-inference-manager-execution-projection-os-peer.html",
+      "metaPath": "./posts/308dee67-7ac8-53b5-addc-2cb457fc4bb7/meta.json"
+    },
+    {
+      "id": "f98b7a33-1153-515d-a3de-88656228bc4b",
+      "title": "19 — Zero-WSL Hermetic Zig, 1.05 ns C++20 ipcz, 6-Agent Trade-Sim, Spotless main &amp; Procedural Video (b8g-video) — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history"
+      ],
+      "url": "./19-zero-wsl-zig-trade-sim-spotless-main-and-procedural-video.html",
+      "metaPath": "./posts/f98b7a33-1153-515d-a3de-88656228bc4b/meta.json"
+    },
+    {
+      "id": "72b5e3bc-bcfd-5ffb-a57f-8d2d70dba5db",
+      "title": "20 — Real Upstream Chromium Compilation, Zero-Python DEPS/CIPD, 5-Subsystem B8G-ABI Dispatch &amp; 1,499 tok/s Xenon-1B — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history",
+        "b8g-abi",
+        "browser"
+      ],
+      "url": "./20-real-chromium-compilation-zero-python-deps-b8g-abi-and-xenon-1b.html",
+      "metaPath": "./posts/72b5e3bc-bcfd-5ffb-a57f-8d2d70dba5db/meta.json"
+    },
+    {
+      "id": "0079b182-a738-5e98-a609-4ed0eb3ced5e",
+      "title": "21 — The 9-Layer B8G-ABI Chromium Architecture: Where Multi-Processing, Per-Isolate Pools &amp; Lock-Free SPSC Belong — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history",
+        "b8g-abi",
+        "browser"
+      ],
+      "url": "./21-9-layer-b8g-abi-chromium-concurrency-and-production-roi.html",
+      "metaPath": "./posts/0079b182-a738-5e98-a609-4ed0eb3ced5e/meta.json"
+    },
+    {
+      "id": "065b1ee9-aea9-5541-aefe-06b0abbf2b95",
+      "title": "Entry #22: Real Upstream Chromium Live, 333-Dep Wrapper Audit, AVSinkIntersection &amp; The 1987 Holonomic Demoscene — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history",
+        "browser"
+      ],
+      "url": "./22-real-chromium-live-333-dep-audit-and-1987-holonomic-demoscene.html",
+      "metaPath": "./posts/065b1ee9-aea9-5541-aefe-06b0abbf2b95/meta.json"
+    },
+    {
+      "id": "cd18a4b5-62dc-5f25-a2c2-d4a4092c8a06",
+      "title": "Field Report #24: The B8G Holonomic 3D Reality Engine — Real-GPU WebGL2 PBR, Soft Shadows, 3D Collision &amp; Vehicle Physics, .asog 4DGS, and Mathematical Safe Gates — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history"
+      ],
+      "url": "./24-holonomic-3d-reality-engine-pbr-physics-asog-and-safe-gates.html",
+      "metaPath": "./posts/cd18a4b5-62dc-5f25-a2c2-d4a4092c8a06/meta.json"
+    },
+    {
+      "id": "6a7b16da-430b-51fa-acb8-42f295842e91",
+      "title": "0.1-Bit LLM Weights Explained: Samsung Research LittleBit, NanoQuant &amp; Awesome-OS Edge Inference — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history",
+        "b8g-abi"
+      ],
+      "url": "./24-sub-1-bit-llm-quantization-littlebit-and-b8g-edge-inference.html",
+      "metaPath": "./posts/6a7b16da-430b-51fa-acb8-42f295842e91/meta.json"
+    },
+    {
+      "id": "cbde2b01-d1e9-5309-aac3-1db9198db91e",
+      "title": "Sovereign Hyperscaler, CAS-RAID, Binary Boxing &amp; Universal Shims: The 2026-11-21 Awesome-OS Unification Wave — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history"
+      ],
+      "url": "./25-sovereign-hyperscaler-cas-raid-binary-boxing-and-universal-shims.html",
+      "metaPath": "./posts/cbde2b01-d1e9-5309-aac3-1db9198db91e/meta.json"
+    },
+    {
+      "id": "edf8264a-20a7-5413-aa0e-4cd05106f2fa",
+      "title": "Prologue: The Five Eras of Systems &amp; Compiler Architecture — Evolutionary Lineage and Master Comparison — The White Dragon Book",
+      "category": "Book",
+      "labels": [
+        "book"
+      ],
+      "url": "./book/00-evolutionary-lineage-and-master-comparison.html",
+      "metaPath": "./posts/edf8264a-20a7-5413-aa0e-4cd05106f2fa/meta.json"
+    },
+    {
+      "id": "573a998e-2fc0-595f-a6ac-3711e1cb66bb",
+      "title": "White Dragon Book — Article 4: When Your Demo Pipeline *Is* Your Product — The White Dragon Book",
+      "category": "Book",
+      "labels": [
+        "book"
+      ],
+      "url": "./book/04-offscreen-ram-demo-compositor.html",
+      "metaPath": "./posts/573a998e-2fc0-595f-a6ac-3711e1cb66bb/meta.json"
+    },
+    {
+      "id": "2fdd19b2-b819-5f30-a95d-2c796e9615a9",
+      "title": "White Dragon Book — Article 5: Step-Wise ABI Evolution — Ending the Flag-Day Upgrade — The White Dragon Book",
+      "category": "Book",
+      "labels": [
+        "book",
+        "b8g-abi"
+      ],
+      "url": "./book/05-step-wise-abi-evolution-zero-flag-day.html",
+      "metaPath": "./posts/2fdd19b2-b819-5f30-a95d-2c796e9615a9/meta.json"
+    },
+    {
+      "id": "25b55076-8241-5ddf-aaaa-46639c8b93e4",
+      "title": "The Bare Metal Truth: From C Kernels &amp; Clean Code to One End-to-End Pipeline Algebra — The White Dragon Book",
+      "category": "Book",
+      "labels": [
+        "book"
+      ],
+      "url": "./book/06-the-bare-metal-truth-four-eras-to-one-algebra.html",
+      "metaPath": "./posts/25b55076-8241-5ddf-aaaa-46639c8b93e4/meta.json"
+    },
+    {
+      "id": "e43c820a-6284-578e-aaf4-6d59f6691133",
+      "title": "Chapter 1: Why 42,375 Translation Units Took 2.5 Hours — The White Dragon Book",
+      "category": "Book",
+      "labels": [
+        "book"
+      ],
+      "url": "./book/ch01-end-of-von-neumann-compilation.html",
+      "metaPath": "./posts/e43c820a-6284-578e-aaf4-6d59f6691133/meta.json"
+    },
+    {
+      "id": "f4d275b5-1a38-5c5a-aa1d-32e3422ec041",
+      "title": "Chapter 2: Zero-AST Composition Algebra (^, &amp;, |&gt;, ∇) — The White Dragon Book",
+      "category": "Book",
+      "labels": [
+        "book"
+      ],
+      "url": "./book/ch02-zero-ast-composition-algebra.html",
+      "metaPath": "./posts/f4d275b5-1a38-5c5a-aa1d-32e3422ec041/meta.json"
+    },
+    {
+      "id": "d393b68f-a76c-5207-ab22-3893eda9e28f",
+      "title": "Chapter 3: Zero-Header B8G-ABI Dispatch Tables — The White Dragon Book",
+      "category": "Book",
+      "labels": [
+        "book",
+        "b8g-abi"
+      ],
+      "url": "./book/ch03-zero-header-b8g-abi-tables.html",
+      "metaPath": "./posts/d393b68f-a76c-5207-ab22-3893eda9e28f/meta.json"
+    },
+    {
+      "id": "84fedb4a-d67f-57b0-a6f2-e7d7746f1c32",
+      "title": "Chapter 4: Content-Addressed Compilation (.b8p CAS Packs &amp; Zero-Q Lookup) — The White Dragon Book",
+      "category": "Book",
+      "labels": [
+        "book"
+      ],
+      "url": "./book/ch04-content-addressed-cas-compilation.html",
+      "metaPath": "./posts/84fedb4a-d67f-57b0-a6f2-e7d7746f1c32/meta.json"
+    },
+    {
+      "id": "0a65c844-49ab-572d-ad17-47cd0d63a3bb",
+      "title": "Chapter 5: W^X (RW → RX) In-Memory Linking &amp; Lazy Trampolines — The White Dragon Book",
+      "category": "Book",
+      "labels": [
+        "book"
+      ],
+      "url": "./book/ch05-wx-in-memory-linking-trampolines.html",
+      "metaPath": "./posts/0a65c844-49ab-572d-ad17-47cd0d63a3bb/meta.json"
+    },
+    {
+      "id": "21efcc2b-fd2d-5381-a8e3-540375f6b719",
+      "title": "Chapter 6: B8G_ARENA_V1 &amp; O(1) Origin Disposal — The White Dragon Book",
+      "category": "Book",
+      "labels": [
+        "book",
+        "b8g-abi"
+      ],
+      "url": "./book/ch06-b8g-arena-v1-o1-origin-disposal.html",
+      "metaPath": "./posts/21efcc2b-fd2d-5381-a8e3-540375f6b719/meta.json"
+    },
+    {
+      "id": "fe9c1766-3936-56dd-a3e2-dd6bb40beb77",
+      "title": "Chapter 7: Lock-Free Zero-Copy IPC (ipcz SPSC Rings) — The White Dragon Book",
+      "category": "Book",
+      "labels": [
+        "book"
+      ],
+      "url": "./book/ch07-lock-free-ipcz-spsc-rings.html",
+      "metaPath": "./posts/fe9c1766-3936-56dd-a3e2-dd6bb40beb77/meta.json"
+    },
+    {
+      "id": "aa32aeac-eac4-5f4d-a246-dba54d838aef",
+      "title": "Chapter 8: Mathematical Intersections (AVSinkIntersection &amp; Unified Capabilities) — The White Dragon Book",
+      "category": "Book",
+      "labels": [
+        "book"
+      ],
+      "url": "./book/ch08-mathematical-intersections-avsink.html",
+      "metaPath": "./posts/aa32aeac-eac4-5f4d-a246-dba54d838aef/meta.json"
+    },
+    {
+      "id": "c01d117c-ecaf-57dc-aa98-7620bd09b678",
+      "title": "Chapter 9: Ephemeral Capabilities &amp; Auto-Revoke Security — The White Dragon Book",
+      "category": "Book",
+      "labels": [
+        "book",
+        "b8g-abi"
+      ],
+      "url": "./book/ch09-ephemeral-capabilities-auto-revoke.html",
+      "metaPath": "./posts/c01d117c-ecaf-57dc-aa98-7620bd09b678/meta.json"
+    },
+    {
+      "id": "eaf0ae85-0ed4-563c-afe8-8058f09815a1",
+      "title": "Chapter 10: Zero-Q Agentic Compilers (ZER0Q + SUBSTRATE + SKIMMER) — The White Dragon Book",
+      "category": "Book",
+      "labels": [
+        "book"
+      ],
+      "url": "./book/ch10-zero-q-agentic-compilers.html",
+      "metaPath": "./posts/eaf0ae85-0ed4-563c-afe8-8058f09815a1/meta.json"
+    },
+    {
+      "id": "aac9dfb4-6152-583b-a0c5-adb45080fb73",
+      "title": "Chapter 11: Mathematical Safe Gates — The Triplet of Total Closure, Atomic Parity &amp; Hygiene — The White Dragon Book",
+      "category": "Book",
+      "labels": [
+        "book"
+      ],
+      "url": "./book/ch11-mathematical-safe-gates-and-total-closure.html",
+      "metaPath": "./posts/aac9dfb4-6152-583b-a0c5-adb45080fb73/meta.json"
+    },
+    {
+      "id": "57d50a11-757f-5227-a3d0-b1f2d84226d7",
+      "title": "Unmatched Developer Productivity: Build at the Speed of Intent — The White Dragon Book",
+      "category": "Book",
+      "labels": [
+        "book"
+      ],
+      "url": "./book/white-dragon-book-build-at-the-speed-of-intent.html",
+      "metaPath": "./posts/57d50a11-757f-5227-a3d0-b1f2d84226d7/meta.json"
+    },
+    {
+      "id": "f79608b0-0b28-5e2e-a18d-b6be89e9c9c0",
+      "title": "Semantic ABI Stability: Why Strict Versioned C11 Tables Turn Monoliths Into Immortal Platforms — The White Dragon Book",
+      "category": "Book",
+      "labels": [
+        "book",
+        "b8g-abi"
+      ],
+      "url": "./book/white-dragon-book-semantic-abi-stability.html",
+      "metaPath": "./posts/f79608b0-0b28-5e2e-a18d-b6be89e9c9c0/meta.json"
+    },
+    {
+      "id": "65f52207-8253-5ac1-afde-e7ff7a4bead9",
+      "title": "The 11.8 KB Binary Strangler Fig: Replacing a 166 MB Monolith Without Forking It — The White Dragon Book",
+      "category": "Book",
+      "labels": [
+        "book"
+      ],
+      "url": "./book/white-dragon-book-strangler-fig-binary-facade.html",
+      "metaPath": "./posts/65f52207-8253-5ac1-afde-e7ff7a4bead9/meta.json"
+    },
+    {
+      "id": "8baabc09-18e3-5edf-a7ac-766d9e30f0cd",
+      "title": "03 · Reproducible Raw Verification Log — Awesome-OS Evidence Pack",
+      "category": "Evidence",
+      "labels": [
+        "evidence"
+      ],
+      "url": "./evidence/benchmarks.html",
+      "metaPath": "./posts/8baabc09-18e3-5edf-a7ac-766d9e30f0cd/meta.json"
+    },
+    {
+      "id": "72d52e09-9d52-597e-ab30-a930cf51f416",
+      "title": "01 · Core Scaling Math (O(N²) → O(1) / O(Δ)) — Awesome-OS Evidence Pack",
+      "category": "Evidence",
+      "labels": [
+        "evidence"
+      ],
+      "url": "./evidence/scaling-math.html",
+      "metaPath": "./posts/72d52e09-9d52-597e-ab30-a930cf51f416/meta.json"
+    },
+    {
+      "id": "5034bc7d-526a-593e-ae8b-433975f04afb",
+      "title": "02 · Formal Security &amp; S³ Quaternion Invariants — Awesome-OS Evidence Pack",
+      "category": "Evidence",
+      "labels": [
+        "evidence"
+      ],
+      "url": "./evidence/security-formal.html",
+      "metaPath": "./posts/5034bc7d-526a-593e-ae8b-433975f04afb/meta.json"
+    },
+    {
+      "id": "7ac379d0-3903-588a-a97d-42a6649a55fc",
+      "title": "01. Ada Lovelace — History of Computers &amp; The Internet",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "history-of-computers"
+      ],
+      "url": "./kids/history-of-computers/01-ada-lovelace.html",
+      "metaPath": "./posts/7ac379d0-3903-588a-a97d-42a6649a55fc/meta.json"
+    },
+    {
+      "id": "d148a971-ff64-5967-afec-c4fcb6ccd7a6",
+      "title": "02. George Boole & Claude Shannon — History of Computers &amp; The Internet",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "history-of-computers"
+      ],
+      "url": "./kids/history-of-computers/02-boole-and-shannon.html",
+      "metaPath": "./posts/d148a971-ff64-5967-afec-c4fcb6ccd7a6/meta.json"
+    },
+    {
+      "id": "a1805eb9-a826-5cdb-a3ea-d71c184cbf17",
+      "title": "03. Alan Turing — History of Computers &amp; The Internet",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "history-of-computers"
+      ],
+      "url": "./kids/history-of-computers/03-alan-turing.html",
+      "metaPath": "./posts/a1805eb9-a826-5cdb-a3ea-d71c184cbf17/meta.json"
+    },
+    {
+      "id": "a14ff992-f5ec-5cbf-af70-3d06b6cc83d5",
+      "title": "04. Konrad Zuse, the ENIAC Six & John von Neumann — History of Computers &amp; The Internet",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "history-of-computers"
+      ],
+      "url": "./kids/history-of-computers/04-zuse-eniac-von-neumann.html",
+      "metaPath": "./posts/a14ff992-f5ec-5cbf-af70-3d06b6cc83d5/meta.json"
+    },
+    {
+      "id": "5e00d251-e3b2-51f3-ab5d-a3dfc53c2c14",
+      "title": "05. Grace Hopper — History of Computers &amp; The Internet",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "history-of-computers"
+      ],
+      "url": "./kids/history-of-computers/05-grace-hopper.html",
+      "metaPath": "./posts/5e00d251-e3b2-51f3-ab5d-a3dfc53c2c14/meta.json"
+    },
+    {
+      "id": "d920ce54-4b44-56e5-a60e-b84d4efeff11",
+      "title": "06. Margaret Hamilton — History of Computers &amp; The Internet",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "history-of-computers"
+      ],
+      "url": "./kids/history-of-computers/06-margaret-hamilton.html",
+      "metaPath": "./posts/d920ce54-4b44-56e5-a60e-b84d4efeff11/meta.json"
+    },
+    {
+      "id": "b0321ba2-55e1-5956-a3b5-e09cb7c4e8b2",
+      "title": "07. Douglas Engelbart — History of Computers &amp; The Internet",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "history-of-computers"
+      ],
+      "url": "./kids/history-of-computers/07-douglas-engelbart.html",
+      "metaPath": "./posts/b0321ba2-55e1-5956-a3b5-e09cb7c4e8b2/meta.json"
+    },
+    {
+      "id": "6cdfebbf-4829-5c38-aaf7-ad31d2c0fffb",
+      "title": "08. Ken Thompson & Dennis Ritchie — History of Computers &amp; The Internet",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "history-of-computers"
+      ],
+      "url": "./kids/history-of-computers/08-thompson-ritchie-unix-c.html",
+      "metaPath": "./posts/6cdfebbf-4829-5c38-aaf7-ad31d2c0fffb/meta.json"
+    },
+    {
+      "id": "0952eaf2-5390-5b21-ac6a-0a44b1aca17f",
+      "title": "09. Vint Cerf, Bob Kahn & Radia Perlman — History of Computers &amp; The Internet",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "history-of-computers"
+      ],
+      "url": "./kids/history-of-computers/09-cerf-kahn-perlman-internet.html",
+      "metaPath": "./posts/0952eaf2-5390-5b21-ac6a-0a44b1aca17f/meta.json"
+    },
+    {
+      "id": "4c47dcdb-2e30-575c-a225-98e4501f2b18",
+      "title": "10. Tim Berners-Lee — History of Computers &amp; The Internet",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "history-of-computers"
+      ],
+      "url": "./kids/history-of-computers/10-tim-berners-lee.html",
+      "metaPath": "./posts/4c47dcdb-2e30-575c-a225-98e4501f2b18/meta.json"
+    },
+    {
+      "id": "a05acb9c-6247-5e27-a0d6-36924e470553",
+      "title": "11. Richard Stallman & Linus Torvalds — History of Computers &amp; The Internet",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "history-of-computers"
+      ],
+      "url": "./kids/history-of-computers/11-stallman-torvalds-open-source.html",
+      "metaPath": "./posts/a05acb9c-6247-5e27-a0d6-36924e470553/meta.json"
+    },
+    {
+      "id": "28369706-5e9b-5c83-abd2-23d11b2d0779",
+      "title": "12. Frank Lemanschik — Awesome-OS &amp; The Next Generation of Builders — History of Computers &amp; The Internet",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "history-of-computers"
+      ],
+      "url": "./kids/history-of-computers/12-your-turn-builders.html",
+      "metaPath": "./posts/28369706-5e9b-5c83-abd2-23d11b2d0779/meta.json"
+    },
+    {
+      "id": "1eb5eb1b-4923-5702-a1ab-755bb1299deb",
+      "title": "Chapter 1: The Glow of the First Atari — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/001-the-glow-of-the-first-atari.html",
+      "metaPath": "./posts/1eb5eb1b-4923-5702-a1ab-755bb1299deb/meta.json"
+    },
+    {
+      "id": "248d64d1-3b23-5fb9-aad3-64eb6325e1a0",
+      "title": "Chapter 2: The Magic Behind the RF Switch — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/002-the-magic-behind-the-first-atari.html",
+      "metaPath": "./posts/248d64d1-3b23-5fb9-aad3-64eb6325e1a0/meta.json"
+    },
+    {
+      "id": "6630c4a2-9f92-57ef-a605-f3f1926837d6",
+      "title": "Chapter 3: READY. Flashing in Blue — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/003-ready-flashing-in-blue.html",
+      "metaPath": "./posts/6630c4a2-9f92-57ef-a605-f3f1926837d6/meta.json"
+    },
+    {
+      "id": "8707a622-6172-5e00-a017-145e4027fb3b",
+      "title": "Chapter 4: LOAD \\&quot;*\\&quot;,8,1 — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/004-load-star-eight-one.html",
+      "metaPath": "./posts/8707a622-6172-5e00-a017-145e4027fb3b/meta.json"
+    },
+    {
+      "id": "d98e645c-4432-5fa5-af2d-fe80e0ba9c1a",
+      "title": "Chapter 5: PEEK, POKE, and the Memory Map — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/005-peek-poke-and-the-memory-map.html",
+      "metaPath": "./posts/d98e645c-4432-5fa5-af2d-fe80e0ba9c1a/meta.json"
+    },
+    {
+      "id": "02fa7581-0570-517c-aca0-1ead9cb23413",
+      "title": "Chapter 6: Songs of the SID Chip — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/006-songs-of-the-sid-chip.html",
+      "metaPath": "./posts/02fa7581-0570-517c-aca0-1ead9cb23413/meta.json"
+    },
+    {
+      "id": "f790984d-90fd-5c21-a9cb-13d63472c6a2",
+      "title": "Chapter 7: Two Brains in One Beige Case — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/007-two-brains-in-one-beige-case.html",
+      "metaPath": "./posts/f790984d-90fd-5c21-a9cb-13d63472c6a2/meta.json"
+    },
+    {
+      "id": "343842c9-7a67-5ea0-a94f-b491cbd996df",
+      "title": "Chapter 8: The Amiga and the Copper Rainbow — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/008-the-amiga-and-the-copper-rainbow.html",
+      "metaPath": "./posts/343842c9-7a67-5ea0-a94f-b491cbd996df/meta.json"
+    },
+    {
+      "id": "8ca61a54-90c7-572c-a494-251fd54bc0b6",
+      "title": "Chapter 9: Screwdrivers on the Kitchen Table — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/009-screwdrivers-on-the-kitchen-table.html",
+      "metaPath": "./posts/8ca61a54-90c7-572c-a494-251fd54bc0b6/meta.json"
+    },
+    {
+      "id": "325a298a-3a76-58e1-abb4-3c92329fcda1",
+      "title": "Chapter 10: Silicon Obeys Honest Rules — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/010-silicon-obeys-honest-rules.html",
+      "metaPath": "./posts/325a298a-3a76-58e1-abb4-3c92329fcda1/meta.json"
+    },
+    {
+      "id": "55ede393-422a-5468-a063-abc954665361",
+      "title": "Chapter 11: The 386 and 486 Ladder — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/011-the-386-and-486-ladder.html",
+      "metaPath": "./posts/55ede393-422a-5468-a063-abc954665361/meta.json"
+    },
+    {
+      "id": "aff5096c-c663-55dd-af10-44670e82b955",
+      "title": "Chapter 12: Jumpers, IRQs, and the Sound Blaster War — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/012-jumpers-irqs-and-the-sound-blaster-war.html",
+      "metaPath": "./posts/aff5096c-c663-55dd-af10-44670e82b955/meta.json"
+    },
+    {
+      "id": "2956ef2d-ef59-5002-a4a1-35f5844b465e",
+      "title": "Chapter 13: The OS/2 Warp Experiment — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/013-the-os2-warp-experiment.html",
+      "metaPath": "./posts/2956ef2d-ef59-5002-a4a1-35f5844b465e/meta.json"
+    },
+    {
+      "id": "37e6a4ed-34e1-5da3-a2fd-0817b7679682",
+      "title": "Chapter 14: Windows 2.0 to 3.11, Novell NetWare &amp; Germany's First LAN Café — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/014-windows-311-and-the-art-of-the-thin-shell.html",
+      "metaPath": "./posts/37e6a4ed-34e1-5da3-a2fd-0817b7679682/meta.json"
+    },
+    {
+      "id": "6b006bc6-8eec-5469-a65b-4b34be061f0b",
+      "title": "Chapter 15: Clouds of 95, Fever of 98 &amp; The Single-Byte Diablo 1 Hex Patch — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/015-clouds-of-95-and-the-fever-of-98.html",
+      "metaPath": "./posts/6b006bc6-8eec-5469-a65b-4b34be061f0b/meta.json"
+    },
+    {
+      "id": "98a08fb8-8140-5d76-a129-3190c0780e5b",
+      "title": "Chapter 16: The Quiet Steel of NT and 2000 — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/016-the-quiet-steel-of-nt-and-2000.html",
+      "metaPath": "./posts/98a08fb8-8140-5d76-a129-3190c0780e5b/meta.json"
+    },
+    {
+      "id": "e2520f00-ec75-571f-a761-b0398a72a532",
+      "title": "Chapter 17: Windows XP and the Last Lean Horizon — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/017-windows-xp-and-the-last-lean-horizon.html",
+      "metaPath": "./posts/e2520f00-ec75-571f-a761-b0398a72a532/meta.json"
+    },
+    {
+      "id": "9636331a-dc2c-572c-afa2-454f31231f4a",
+      "title": "Chapter 18: Glass, Shadows, and the Seven Truce — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/018-glass-shadows-and-the-seven-truce.html",
+      "metaPath": "./posts/9636331a-dc2c-572c-afa2-454f31231f4a/meta.json"
+    },
+    {
+      "id": "1426de9b-c35a-5a00-a54a-211d724051a2",
+      "title": "Chapter 19: Tiles, Telemetry, and the Noise Machine — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/019-tiles-telemetry-and-the-noise-machine.html",
+      "metaPath": "./posts/1426de9b-c35a-5a00-a54a-211d724051a2/meta.json"
+    },
+    {
+      "id": "2b8e9622-b9dd-5d4a-a2f1-638a4a89990b",
+      "title": "Chapter 20: X-Ray Eyes for Bloat and Speed — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/020-xray-eyes-for-bloat-and-speed.html",
+      "metaPath": "./posts/2b8e9622-b9dd-5d4a-a2f1-638a4a89990b/meta.json"
+    },
+    {
+      "id": "c564e032-121f-51c9-a3ed-b902599b90d8",
+      "title": "Chapter 21: The Phosphor Midnight — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/021-the-phosphor-midnight.html",
+      "metaPath": "./posts/c564e032-121f-51c9-a3ed-b902599b90d8/meta.json"
+    },
+    {
+      "id": "3d6a1222-b6ee-56fb-ac09-4978e68b6ef8",
+      "title": "Chapter 22: Cassette Decks and Clock Cycles — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/022-cassette-decks-and-clock-cycles.html",
+      "metaPath": "./posts/3d6a1222-b6ee-56fb-ac09-4978e68b6ef8/meta.json"
+    },
+    {
+      "id": "2382c0fe-c640-521a-ae9c-9b2e3432a49e",
+      "title": "Chapter 23: The Roof Under the Satellites — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/023-the-roof-under-the-satellites.html",
+      "metaPath": "./posts/2382c0fe-c640-521a-ae9c-9b2e3432a49e/meta.json"
+    },
+    {
+      "id": "3928a851-7be7-5ddf-a1c1-4edb6bea39a7",
+      "title": "Chapter 24: Static in the Hallway — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/024-static-in-the-hallway.html",
+      "metaPath": "./posts/3928a851-7be7-5ddf-a1c1-4edb6bea39a7/meta.json"
+    },
+    {
+      "id": "34aac152-de04-5d71-a552-f1d492553e80",
+      "title": "Chapter 25: Notes Passed in Plain Text — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/025-notes-passed-in-plain-text.html",
+      "metaPath": "./posts/34aac152-de04-5d71-a552-f1d492553e80/meta.json"
+    },
+    {
+      "id": "95ef0d1d-88de-5277-a618-2ceb2e1b2e52",
+      "title": "Chapter 26: The Undocumented Silence — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/026-the-undocumented-silence.html",
+      "metaPath": "./posts/95ef0d1d-88de-5277-a618-2ceb2e1b2e52/meta.json"
+    },
+    {
+      "id": "e20876c9-88ff-5fe3-a1ab-16b5cc2ecbf3",
+      "title": "Chapter 27: Non-Deterministic Heartbeats — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/027-non-deterministic-heartbeats.html",
+      "metaPath": "./posts/e20876c9-88ff-5fe3-a1ab-16b5cc2ecbf3/meta.json"
+    },
+    {
+      "id": "ff5791af-e647-5f3f-a285-75298f388f39",
+      "title": "Chapter 28: Ten Layers Down — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/028-ten-layers-down.html",
+      "metaPath": "./posts/ff5791af-e647-5f3f-a285-75298f388f39/meta.json"
+    },
+    {
+      "id": "a8db18a3-3860-546a-adec-6a9c8b0afb4b",
+      "title": "Chapter 29: Rain on the Bus Window — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/029-rain-on-the-bus-window.html",
+      "metaPath": "./posts/a8db18a3-3860-546a-adec-6a9c8b0afb4b/meta.json"
+    },
+    {
+      "id": "41f66835-34c5-5bb6-a436-93ac322a6b5a",
+      "title": "Chapter 30: Frequencies of Becoming — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/030-frequencies-of-becoming.html",
+      "metaPath": "./posts/41f66835-34c5-5bb6-a436-93ac322a6b5a/meta.json"
+    },
+    {
+      "id": "926cf5f4-8156-5e77-a95b-9db74f5ef031",
+      "title": "Chapter 31: The Jobs Nobody Wanted — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/031-the-jobs-nobody-wanted.html",
+      "metaPath": "./posts/926cf5f4-8156-5e77-a95b-9db74f5ef031/meta.json"
+    },
+    {
+      "id": "5c6d68d7-4703-5c59-a1ec-2a515b9f47b8",
+      "title": "Chapter 32: The Ticket Reseller Labyrinth — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/032-the-ticket-reseller-labyrinth.html",
+      "metaPath": "./posts/5c6d68d7-4703-5c59-a1ec-2a515b9f47b8/meta.json"
+    },
+    {
+      "id": "aeacb9f4-c4f1-526b-a3d5-3a98af40a6bd",
+      "title": "Chapter 33: When the DOM Fights Back — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/033-when-the-dom-fights-back.html",
+      "metaPath": "./posts/aeacb9f4-c4f1-526b-a3d5-3a98af40a6bd/meta.json"
+    },
+    {
+      "id": "0fc743d3-b5bb-55ca-ab90-0947afe0eb38",
+      "title": "Chapter 34: The First Million at the Door — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/034-the-first-million-at-the-door.html",
+      "metaPath": "./posts/0fc743d3-b5bb-55ca-ab90-0947afe0eb38/meta.json"
+    },
+    {
+      "id": "8207a877-e2fc-5bec-a583-6523b76b2c9d",
+      "title": "Chapter 35: Every Byte and Millisecond — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/035-every-byte-and-millisecond.html",
+      "metaPath": "./posts/8207a877-e2fc-5bec-a583-6523b76b2c9d/meta.json"
+    },
+    {
+      "id": "05f50c14-a8ef-5617-ac76-9a01fed40e40",
+      "title": "Chapter 36: The Thundering Herd at Midnight — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/036-the-thundering-herd-at-midnight.html",
+      "metaPath": "./posts/05f50c14-a8ef-5617-ac76-9a01fed40e40/meta.json"
+    },
+    {
+      "id": "2c849788-8a06-5358-a21e-ee6abd65f264",
+      "title": "Chapter 37: Bare-Metal Survival — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/037-bare-metal-survival.html",
+      "metaPath": "./posts/2c849788-8a06-5358-a21e-ee6abd65f264/meta.json"
+    },
+    {
+      "id": "87befa42-4274-5545-a889-39799f2fbb99",
+      "title": "Chapter 38: Coffee, Exhaustion, and a Warm Voice — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/038-coffee-exhaustion-and-a-warm-voice.html",
+      "metaPath": "./posts/87befa42-4274-5545-a889-39799f2fbb99/meta.json"
+    },
+    {
+      "id": "eb5ed447-c781-5a86-aae5-b69184f757e4",
+      "title": "Chapter 39: The Anatomy of a Bloated Stack — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/039-the-anatomy-of-a-bloated-stack.html",
+      "metaPath": "./posts/eb5ed447-c781-5a86-aae5-b69184f757e4/meta.json"
+    },
+    {
+      "id": "1e5a9fdc-299c-53d8-a943-950b468e5e8c",
+      "title": "Chapter 40: Forged Under Real Load — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/040-forged-under-real-load.html",
+      "metaPath": "./posts/1e5a9fdc-299c-53d8-a943-950b468e5e8c/meta.json"
+    },
+    {
+      "id": "b0ab8470-7d10-54ce-a080-5f55981f1abd",
+      "title": "Chapter 41: The Sound of a Human Breath — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/041-the-sound-of-a-human-breath.html",
+      "metaPath": "./posts/b0ab8470-7d10-54ce-a080-5f55981f1abd/meta.json"
+    },
+    {
+      "id": "e66f8891-b3b0-5323-a598-b47da1fa4c30",
+      "title": "Chapter 42: The Vanished Notebooks — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/042-the-vanished-notebooks.html",
+      "metaPath": "./posts/e66f8891-b3b0-5323-a598-b47da1fa4c30/meta.json"
+    },
+    {
+      "id": "000fbb7b-a206-5380-a984-0a0c6e9893aa",
+      "title": "Chapter 43: Teaching Silicon to Listen — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/043-teaching-silicon-to-listen.html",
+      "metaPath": "./posts/000fbb7b-a206-5380-a984-0a0c6e9893aa/meta.json"
+    },
+    {
+      "id": "11aeac05-6ab8-5182-ab56-c153e7e28dc9",
+      "title": "Chapter 44: When One Machine Is a Lie — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/044-when-one-machine-is-a-lie.html",
+      "metaPath": "./posts/11aeac05-6ab8-5182-ab56-c153e7e28dc9/meta.json"
+    },
+    {
+      "id": "22f04b44-aac2-5948-a68e-43ac29b101cb",
+      "title": "Chapter 45: The Anatomy of a Failover — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/045-the-anatomy-of-a-failover.html",
+      "metaPath": "./posts/22f04b44-aac2-5948-a68e-43ac29b101cb/meta.json"
+    },
+    {
+      "id": "fcf5c5c8-3370-5ba4-af27-6bc74e504190",
+      "title": "Chapter 46: The Split-Brain Nightmare — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/046-the-split-brain-nightmare.html",
+      "metaPath": "./posts/fcf5c5c8-3370-5ba4-af27-6bc74e504190/meta.json"
+    },
+    {
+      "id": "bf7b0c8f-498a-586a-a615-dc2fcbd6f390",
+      "title": "Chapter 47: Ghosts in the Packet Stream — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/047-ghosts-in-the-packet-stream.html",
+      "metaPath": "./posts/bf7b0c8f-498a-586a-a615-dc2fcbd6f390/meta.json"
+    },
+    {
+      "id": "670030f8-28b1-5476-aa87-d401ba757984",
+      "title": "Chapter 48: Pulling the Plug on Purpose — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/048-pulling-the-plug-on-purpose.html",
+      "metaPath": "./posts/670030f8-28b1-5476-aa87-d401ba757984/meta.json"
+    },
+    {
+      "id": "2b94e4fd-fb96-549a-ad76-0467fd1a1e02",
+      "title": "Chapter 49: Full-Stack Resilience — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/049-full-stack-resilience.html",
+      "metaPath": "./posts/2b94e4fd-fb96-549a-ad76-0467fd1a1e02/meta.json"
+    },
+    {
+      "id": "5196d49c-19dc-5faf-afa3-62ae17454a23",
+      "title": "Chapter 50: Reliability Is Math, Not Luck — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank",
+        "b8g-abi"
+      ],
+      "url": "./kids/young-frank/050-reliability-is-math-not-luck.html",
+      "metaPath": "./posts/5196d49c-19dc-5faf-afa3-62ae17454a23/meta.json"
+    },
+    {
+      "id": "37a6a9f5-5284-5ed1-a277-55fc6cc6bddf",
+      "title": "Chapter 51: When the Storm Hits Outside the Terminal — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/051-when-the-storm-hits-outside-the-terminal.html",
+      "metaPath": "./posts/37a6a9f5-5284-5ed1-a277-55fc6cc6bddf/meta.json"
+    },
+    {
+      "id": "bfc4cd95-8a66-53ef-aa80-a1b7c932dce6",
+      "title": "Chapter 52: The Fracture of a Quiet Heartbreak — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/052-the-fracture-of-a-quiet-heartbreak.html",
+      "metaPath": "./posts/bfc4cd95-8a66-53ef-aa80-a1b7c932dce6/meta.json"
+    },
+    {
+      "id": "19ac385a-4bf8-5fae-ad55-a42b4cc60a7f",
+      "title": "Chapter 53: Wide-Open Doors and the Easy Money — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/053-wide-open-doors-and-the-easy-money.html",
+      "metaPath": "./posts/19ac385a-4bf8-5fae-ad55-a42b4cc60a7f/meta.json"
+    },
+    {
+      "id": "31ceac61-34d9-50e8-a380-28793f1900c8",
+      "title": "Chapter 54: The Weight of Saying No — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/054-the-weight-of-saying-no.html",
+      "metaPath": "./posts/31ceac61-34d9-50e8-a380-28793f1900c8/meta.json"
+    },
+    {
+      "id": "bcd9f293-73db-5e4d-ab50-c12b0b9c5f9b",
+      "title": "Chapter 55: Loyalty When the Lights Go Out — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/055-loyalty-when-the-lights-go-out.html",
+      "metaPath": "./posts/bcd9f293-73db-5e4d-ab50-c12b0b9c5f9b/meta.json"
+    },
+    {
+      "id": "9ddf2d29-4dfd-5b29-a690-57e21caefc51",
+      "title": "Chapter 56: The Night the Static Cleared — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/056-the-night-the-static-cleared.html",
+      "metaPath": "./posts/9ddf2d29-4dfd-5b29-a690-57e21caefc51/meta.json"
+    },
+    {
+      "id": "6275b71a-3736-5fae-aaac-aaaeae288ce6",
+      "title": "Chapter 57: Two Cups of Coffee at Midnight — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/057-two-cups-of-coffee-at-midnight.html",
+      "metaPath": "./posts/6275b71a-3736-5fae-aaac-aaaeae288ce6/meta.json"
+    },
+    {
+      "id": "6a69d083-1b68-5af9-a959-8b23b8f69e3d",
+      "title": "Chapter 58: Learning to Lower the Firewall — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/058-learning-to-lower-the-firewall.html",
+      "metaPath": "./posts/6a69d083-1b68-5af9-a959-8b23b8f69e3d/meta.json"
+    },
+    {
+      "id": "e3292f50-e7a2-5c32-a7cf-92a051d5ebd2",
+      "title": "Chapter 59: A Warm Harbor in the Darkest Night — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/059-a-warm-harbor-in-the-darkest-night.html",
+      "metaPath": "./posts/e3292f50-e7a2-5c32-a7cf-92a051d5ebd2/meta.json"
+    },
+    {
+      "id": "2d6e2f53-91cf-5042-a354-b48fb5bde78b",
+      "title": "Chapter 60: Standing Your Ground with a Full Heart — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/060-standing-your-ground-with-a-full-heart.html",
+      "metaPath": "./posts/2d6e2f53-91cf-5042-a354-b48fb5bde78b/meta.json"
+    },
+    {
+      "id": "2848ef6e-a5a7-53fe-a617-df0c3b2a5d25",
+      "title": "Chapter 61: The Quiet After the Storm — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/061-the-quiet-after-the-storm.html",
+      "metaPath": "./posts/2848ef6e-a5a7-53fe-a617-df0c3b2a5d25/meta.json"
+    },
+    {
+      "id": "02590b57-b61c-5405-af8a-2577dee3c7d2",
+      "title": "Chapter 62: The Promise of Reproducibility — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/062-the-promise-of-reproducibility.html",
+      "metaPath": "./posts/02590b57-b61c-5405-af8a-2577dee3c7d2/meta.json"
+    },
+    {
+      "id": "7af54f8b-b2e2-573c-a803-e4131bb0aa28",
+      "title": "Chapter 63: The Thousand Runbooks — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/063-the-thousand-runbooks.html",
+      "metaPath": "./posts/7af54f8b-b2e2-573c-a803-e4131bb0aa28/meta.json"
+    },
+    {
+      "id": "e3fc36a3-5ab5-576f-af3c-33622fe5e0d7",
+      "title": "Chapter 64: The Babel of Runtimes — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/064-the-babel-of-runtimes.html",
+      "metaPath": "./posts/e3fc36a3-5ab5-576f-af3c-33622fe5e0d7/meta.json"
+    },
+    {
+      "id": "fd3156e4-d975-5f40-a207-0c3bcc8b71f5",
+      "title": "Chapter 65: Layers Upon Layers — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/065-layers-upon-layers.html",
+      "metaPath": "./posts/fd3156e4-d975-5f40-a207-0c3bcc8b71f5/meta.json"
+    },
+    {
+      "id": "53d940fa-dd91-55d5-abdc-ec411c76bd0c",
+      "title": "Chapter 66: The Dependency Avalanche — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/066-the-dependency-avalanche.html",
+      "metaPath": "./posts/53d940fa-dd91-55d5-abdc-ec411c76bd0c/meta.json"
+    },
+    {
+      "id": "7f972d0c-1bf3-5015-a304-3fac991e8731",
+      "title": "Chapter 67: The Midnight Argument with the Stack — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/067-the-midnight-argument-with-the-stack.html",
+      "metaPath": "./posts/7f972d0c-1bf3-5015-a304-3fac991e8731/meta.json"
+    },
+    {
+      "id": "ee4c7b2c-d087-5135-a033-1f41d7ee006b",
+      "title": "Chapter 68: Drawing the Mountain — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/068-drawing-the-mountain.html",
+      "metaPath": "./posts/ee4c7b2c-d087-5135-a033-1f41d7ee006b/meta.json"
+    },
+    {
+      "id": "3530c7f3-d8cc-51ce-ad47-b6b2e73bf834",
+      "title": "Chapter 69: The Epiphany of Unification — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/069-the-epiphany-of-unification.html",
+      "metaPath": "./posts/3530c7f3-d8cc-51ce-ad47-b6b2e73bf834/meta.json"
+    },
+    {
+      "id": "845811eb-b11c-5e09-aa6d-082634141a6e",
+      "title": "Chapter 70: The Compass Points to the Engine — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/070-the-compass-points-to-the-engine.html",
+      "metaPath": "./posts/845811eb-b11c-5e09-aa6d-082634141a6e/meta.json"
+    },
+    {
+      "id": "b633247b-d968-525d-a65f-8d6bd7e35d5f",
+      "title": "Chapter 71: Trusting the Source Code Over the Pitch — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/071-trusting-the-source-code-over-the-pitch.html",
+      "metaPath": "./posts/b633247b-d968-525d-a65f-8d6bd7e35d5f/meta.json"
+    },
+    {
+      "id": "42894551-8db7-5b10-a51c-dd80190f2ffb",
+      "title": "Chapter 72: Inside the V8 Engine Room — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/072-inside-the-v8-engine-room.html",
+      "metaPath": "./posts/42894551-8db7-5b10-a51c-dd80190f2ffb/meta.json"
+    },
+    {
+      "id": "72939cf5-febe-519e-a7ad-11dfb408d9ae",
+      "title": "Chapter 73: Chromium as an Operating System — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank",
+        "browser"
+      ],
+      "url": "./kids/young-frank/073-chromium-as-an-operating-system.html",
+      "metaPath": "./posts/72939cf5-febe-519e-a7ad-11dfb408d9ae/meta.json"
+    },
+    {
+      "id": "1b72e9cb-1024-5975-a7ac-df67ed1980e4",
+      "title": "Chapter 74: Discovering Fuchsia and the Zircon Kernel — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/074-discovering-fuchsia-and-the-zircon-kernel.html",
+      "metaPath": "./posts/1b72e9cb-1024-5975-a7ac-df67ed1980e4/meta.json"
+    },
+    {
+      "id": "11f6ad81-ab6f-522e-a4f1-dddda662f0cb",
+      "title": "Chapter 75: The Architecture of Capabilities — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank",
+        "b8g-abi"
+      ],
+      "url": "./kids/young-frank/075-the-architecture-of-capabilities.html",
+      "metaPath": "./posts/11f6ad81-ab6f-522e-a4f1-dddda662f0cb/meta.json"
+    },
+    {
+      "id": "e408bcce-53fd-54b1-a531-12ff1f5177f3",
+      "title": "Chapter 76: Listening to the Open Council Tables — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/076-listening-to-the-open-council-tables.html",
+      "metaPath": "./posts/e408bcce-53fd-54b1-a531-12ff1f5177f3/meta.json"
+    },
+    {
+      "id": "1a7a8167-c434-5612-a1ed-5ad22a78c708",
+      "title": "Chapter 77: When Engineers Argue in Public — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/077-when-engineers-argue-in-public.html",
+      "metaPath": "./posts/1a7a8167-c434-5612-a1ed-5ad22a78c708/meta.json"
+    },
+    {
+      "id": "f8cd95a8-63b2-5b1f-a757-25cde5d90f25",
+      "title": "Chapter 78: The Day WebContainers Booted in a Tab — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/078-the-day-webcontainers-booted-in-a-tab.html",
+      "metaPath": "./posts/f8cd95a8-63b2-5b1f-a757-25cde5d90f25/meta.json"
+    },
+    {
+      "id": "fe1353a7-2e34-589f-ad36-61b4bc4a47d9",
+      "title": "Chapter 79: The Bridge Nobody Else Saw — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/079-the-bridge-nobody-else-saw.html",
+      "metaPath": "./posts/fe1353a7-2e34-589f-ad36-61b4bc4a47d9/meta.json"
+    },
+    {
+      "id": "c7d9c076-fb6c-5f1f-ae55-5d5ebaf78d38",
+      "title": "Chapter 80: Drawing the Blueprint for the Standards Fight — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/080-drawing-the-blueprint-for-the-standards-fight.html",
+      "metaPath": "./posts/c7d9c076-fb6c-5f1f-ae55-5d5ebaf78d38/meta.json"
+    },
+    {
+      "id": "4bc70763-17d3-5cae-a6a0-364c8862b616",
+      "title": "Chapter 81: The Hall of Committees — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/081-the-hall-of-committees.html",
+      "metaPath": "./posts/4bc70763-17d3-5cae-a6a0-364c8862b616/meta.json"
+    },
+    {
+      "id": "25f0c562-213f-59c9-a737-76338831a662",
+      "title": "Chapter 82: The ECMA Stage-Zero Wall — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/082-the-ecma-stage-zero-wall.html",
+      "metaPath": "./posts/25f0c562-213f-59c9-a737-76338831a662/meta.json"
+    },
+    {
+      "id": "1352c14e-9ee1-55bb-aa28-2d2592e9fcd9",
+      "title": "Chapter 83: TypeScript's Invisible Ceiling — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/083-typescripts-invisible-ceiling.html",
+      "metaPath": "./posts/1352c14e-9ee1-55bb-aa28-2d2592e9fcd9/meta.json"
+    },
+    {
+      "id": "fab7225a-fb99-58ac-afdb-185f48d553cc",
+      "title": "Chapter 84: WinterCG and the Promise of One Runtime — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/084-wintercg-and-the-promise-of-one-runtime.html",
+      "metaPath": "./posts/fab7225a-fb99-58ac-afdb-185f48d553cc/meta.json"
+    },
+    {
+      "id": "df9e761e-3575-5d74-ace2-c9a0a3b15e44",
+      "title": "Chapter 85: Letters to the Node Maintainers — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/085-letters-to-the-node-maintainers.html",
+      "metaPath": "./posts/df9e761e-3575-5d74-ace2-c9a0a3b15e44/meta.json"
+    },
+    {
+      "id": "e3f1e217-693f-50f2-a254-7a397a1e3941",
+      "title": "Chapter 86: The VS Code Fork Labyrinth — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/086-the-vs-code-fork-labyrinth.html",
+      "metaPath": "./posts/e3f1e217-693f-50f2-a254-7a397a1e3941/meta.json"
+    },
+    {
+      "id": "884fa26f-c7c5-57b2-a743-7e7bdfc38f88",
+      "title": "Chapter 87: The Wall of Silos — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/087-the-wall-of-silos.html",
+      "metaPath": "./posts/884fa26f-c7c5-57b2-a743-7e7bdfc38f88/meta.json"
+    },
+    {
+      "id": "c2e737c4-477a-546b-ac2d-23229f094736",
+      "title": "Chapter 88: Anger at the Locked Door — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/088-anger-at-the-locked-door.html",
+      "metaPath": "./posts/c2e737c4-477a-546b-ac2d-23229f094736/meta.json"
+    },
+    {
+      "id": "1b9ee676-1b79-5daa-ae58-64c3e20c6703",
+      "title": "Chapter 89: Accepting the Block — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/089-accepting-the-block.html",
+      "metaPath": "./posts/1b9ee676-1b79-5daa-ae58-64c3e20c6703/meta.json"
+    },
+    {
+      "id": "54d2bf08-e57c-5233-a5a1-0ff03b4a35ba",
+      "title": "Chapter 90: Back to the Math — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/090-back-to-the-math.html",
+      "metaPath": "./posts/54d2bf08-e57c-5233-a5a1-0ff03b4a35ba/meta.json"
+    },
+    {
+      "id": "d4ad1206-4d86-5abe-ac3e-539f91d3f44b",
+      "title": "Chapter 91: The Quiet Watcher of Early AI — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/091-the-quiet-watcher-of-early-ai.html",
+      "metaPath": "./posts/d4ad1206-4d86-5abe-ac3e-539f91d3f44b/meta.json"
+    },
+    {
+      "id": "3c6b94c3-ee2a-5723-a6a3-f4af88ee9f95",
+      "title": "Chapter 92: The Invention of Prompt Algebra — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/092-the-invention-of-prompt-algebra.html",
+      "metaPath": "./posts/3c6b94c3-ee2a-5723-a6a3-f4af88ee9f95/meta.json"
+    },
+    {
+      "id": "963fcf4f-5ce9-5939-a5dd-0209212e9f59",
+      "title": "Chapter 93: Zero-Header Proof — B8G-ABI v3 — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank",
+        "b8g-abi"
+      ],
+      "url": "./kids/young-frank/093-zero-header-proof-b8g-abi-v3.html",
+      "metaPath": "./posts/963fcf4f-5ce9-5939-a5dd-0209212e9f59/meta.json"
+    },
+    {
+      "id": "61f7b2e1-2a21-54fd-a110-5913930e15d7",
+      "title": "Chapter 94: The O(1) Heartbeat of B8G_ARENA_V1 — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank",
+        "b8g-abi"
+      ],
+      "url": "./kids/young-frank/094-the-o1-heartbeat-of-b8g-arena-v1.html",
+      "metaPath": "./posts/61f7b2e1-2a21-54fd-a110-5913930e15d7/meta.json"
+    },
+    {
+      "id": "7f0ebb40-17de-5fb5-a10e-f9c4ecb75122",
+      "title": "Chapter 95: Safe Gates and Honest Boundaries — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/095-safe-gates-and-honest-boundaries.html",
+      "metaPath": "./posts/7f0ebb40-17de-5fb5-a10e-f9c4ecb75122/meta.json"
+    },
+    {
+      "id": "bcd4f188-ed76-55cd-aad8-46a4a63d425b",
+      "title": "Chapter 96: The Content-Addressed Forge — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/096-the-content-addressed-forge.html",
+      "metaPath": "./posts/bcd4f188-ed76-55cd-aad8-46a4a63d425b/meta.json"
+    },
+    {
+      "id": "a05534bc-1192-572f-a3d8-1f301f190d76",
+      "title": "Chapter 97: Writing the White Dragon Book — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/097-writing-the-white-dragon-book.html",
+      "metaPath": "./posts/a05534bc-1192-572f-a3d8-1f301f190d76/meta.json"
+    },
+    {
+      "id": "a7a74ee3-6a93-55fb-a8c2-5b94410d818d",
+      "title": "Chapter 98: When the Mirror Woke Up — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/098-when-the-mirror-woke-up.html",
+      "metaPath": "./posts/a7a74ee3-6a93-55fb-a8c2-5b94410d818d/meta.json"
+    },
+    {
+      "id": "1c2f06ba-1670-5e3e-aeec-76d4f7505b46",
+      "title": "Chapter 99: Building at the Speed of Intent — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/099-building-at-the-speed-of-intent.html",
+      "metaPath": "./posts/1c2f06ba-1670-5e3e-aeec-76d4f7505b46/meta.json"
+    },
+    {
+      "id": "15fb7475-2393-517b-a315-8b481d3c027d",
+      "title": "Chapter 100: The Final Alignment — Young Frank &amp; The Atari Glow",
+      "category": "Kids & Stories",
+      "labels": [
+        "kids",
+        "young-frank"
+      ],
+      "url": "./kids/young-frank/100-the-final-alignment.html",
+      "metaPath": "./posts/15fb7475-2393-517b-a315-8b481d3c027d/meta.json"
+    },
+    {
+      "id": "bf848436-287e-569d-a298-49a7bf70ea71",
+      "title": "Venture 01 — B8G Enterprise Browser — B8G Demo Studio",
+      "category": "Showcase",
+      "labels": [
+        "showcase",
+        "browser"
+      ],
+      "url": "./showcase/01-enterprise-browser-demo.html",
+      "metaPath": "./posts/bf848436-287e-569d-a298-49a7bf70ea71/meta.json"
+    },
+    {
+      "id": "52132a1a-0465-5f67-a9e9-31579eb16e55",
+      "title": "Venture 02 — B8G Sovereign Git Forge — B8G Demo Studio",
+      "category": "Showcase",
+      "labels": [
+        "showcase"
+      ],
+      "url": "./showcase/02-sovereign-git-forge-demo.html",
+      "metaPath": "./posts/52132a1a-0465-5f67-a9e9-31579eb16e55/meta.json"
+    },
+    {
+      "id": "6695f31f-7777-560a-a5d8-f60f3da92fe8",
+      "title": "Venture 03 — B8G Universal Brain & VS Code Extension — B8G Demo Studio",
+      "category": "Showcase",
+      "labels": [
+        "showcase"
+      ],
+      "url": "./showcase/03-universal-brain-ide-demo.html",
+      "metaPath": "./posts/6695f31f-7777-560a-a5d8-f60f3da92fe8/meta.json"
+    },
+    {
+      "id": "ddcb5fac-2c38-5b15-a596-a2a1769bd8b4",
+      "title": "Venture 04 — B8G Zero-Copy Desktop App Runtime — B8G Demo Studio",
+      "category": "Showcase",
+      "labels": [
+        "showcase"
+      ],
+      "url": "./showcase/04-zero-copy-desktop-demo.html",
+      "metaPath": "./posts/ddcb5fac-2c38-5b15-a596-a2a1769bd8b4/meta.json"
+    },
+    {
+      "id": "ea27b703-3cd4-5411-aba6-a1169b9dcc56",
+      "title": "B8G-ABI v2 -> v3 — Step-Wise Zero-Flag-Day Upgrade Proof — B8G Demo Studio",
+      "category": "Showcase",
+      "labels": [
+        "showcase",
+        "b8g-abi"
+      ],
+      "url": "./showcase/05-abi-v3-stepwise-upgrade-demo.html",
+      "metaPath": "./posts/ea27b703-3cd4-5411-aba6-a1169b9dcc56/meta.json"
+    },
+    {
+      "id": "0113fecc-0238-5fe1-a005-3f4974812b8b",
+      "title": "Awesome-OS // Live 4D Gaussian Splat Viewer (.asog + TRiGS SE(3))",
+      "category": "Showcase",
+      "labels": [
+        "showcase"
+      ],
+      "url": "./showcase/asog-4dgs.html",
+      "metaPath": "./posts/0113fecc-0238-5fe1-a005-3f4974812b8b/meta.json"
+    },
+    {
+      "id": "0a0685f4-a66d-5676-afeb-47533ae4c773",
+      "title": "NLnet / NGI0 Core — Sovereign Open-Source Browser & Toolchain Proof — B8G Demo Studio",
+      "category": "Showcase",
+      "labels": [
+        "showcase"
+      ],
+      "url": "./showcase/nlnet-ngi0-grant-demo.html",
+      "metaPath": "./posts/0a0685f4-a66d-5676-afeb-47533ae4c773/meta.json"
+    },
+    {
+      "id": "679a9a8c-4cfb-5fb6-a833-f857a6fcd7ad",
+      "title": "Awesome-OS // Live Interactive Desktop (B8G-ABI v3)",
+      "category": "Showcase",
+      "labels": [
+        "showcase"
+      ],
+      "url": "./showcase/os-desktop.html",
+      "metaPath": "./posts/679a9a8c-4cfb-5fb6-a833-f857a6fcd7ad/meta.json"
+    },
+    {
+      "id": "82031dc3-5796-5d51-a491-08ab16db55a8",
+      "title": "B8G Sovereign Stack — YC Live Technical Proof — B8G Demo Studio",
+      "category": "Showcase",
+      "labels": [
+        "showcase",
+        "b8g-abi"
+      ],
+      "url": "./showcase/yc-b8g-sovereign-demo.html",
+      "metaPath": "./posts/82031dc3-5796-5d51-a491-08ab16db55a8/meta.json"
+    },
+    {
+      "id": "281873c7-73c0-5738-a771-9ee57ab0b0da",
+      "title": "Ending Flag-Day Upgrades: Step-Wise B8G-ABI v2 → v3 Hot-Swap on Live Chromium — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history",
+        "b8g-abi"
+      ],
+      "url": "./step-wise-b8g-abi-v3-upgrade-and-offscreen-ram-demo-studio.html",
+      "metaPath": "./posts/281873c7-73c0-5738-a771-9ee57ab0b0da/meta.json"
+    },
+    {
+      "id": "e5f1b508-7790-5155-a8fd-4925c9229a11",
+      "title": "Film Script &amp; Visual Direction: Entering Unknown Territory — The Geometry of Living Software — Awesome-OS Blog",
+      "category": "Dev History",
+      "labels": [
+        "dev-history"
+      ],
+      "url": "./video-production-guide-holonomic-e2c.html",
+      "metaPath": "./posts/e5f1b508-7790-5155-a8fd-4925c9229a11/meta.json"
+    }
+  ]
+}
